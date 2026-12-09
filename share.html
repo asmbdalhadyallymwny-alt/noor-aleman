@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#075b45">
+<title>نور الإيمان | طريقك إلى الطمأنينة</title>
+<meta name="description" content="نور الإيمان، موقع يجمع القرآن الكريم والأذكار والأدعية وأسماء الله الحسنى في مكان واحد.">
+<meta property="og:title" content="نور الإيمان">
+<meta property="og:description" content="رفيقك اليومي للقرآن الكريم والأذكار والأدعية.">
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:linear-gradient(145deg,#063f32,#087354);color:#fff;min-height:100vh;display:grid;place-items:center;padding:22px}.card{width:min(100%,520px);text-align:center;padding:34px 24px;border:1px solid #d7b96b88;border-radius:26px;background:#052f28dd;box-shadow:0 18px 55px #001c1670}.mark{font-size:54px;margin-bottom:8px}.tag{color:#e8ce8a;font-size:14px;letter-spacing:.5px}.title{font-size:36px;margin:10px 0;color:#f5dda0}.desc{font-size:17px;line-height:1.9;color:#e9f4ef;margin:14px 0 24px}.features{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin:22px 0 26px}.feature{padding:13px 8px;border:1px solid #d7b96b55;border-radius:14px;background:#ffffff0b;font-size:15px}.actions{display:grid;gap:12px}.btn{display:block;text-decoration:none;border:0;border-radius:14px;padding:15px;font-size:17px;font-weight:bold;cursor:pointer}.primary{background:#e5c77c;color:#173d31}.secondary{background:#ffffff12;color:#fff;border:1px solid #ffffff55}.note{font-size:12px;color:#c9ddd4;margin-top:22px}
+</style>
+</head>
+<body>
+<main class="card">
+<div class="mark">☪</div>
+<div class="tag">مساحة للذكر والسكينة</div>
+<h1 class="title">نور الإيمان</h1>
+<p class="desc">اجعل للقرآن والذكر نصيبًا من يومك. اكتشف موقعًا يجمع لك القرآن الكريم والأذكار والأدعية وأسماء الله الحسنى في مكان واحد، بتصميم بسيط يناسب هاتفك.</p>
+<section class="features" aria-label="مميزات الموقع">
+<div class="feature">📖 القرآن الكريم</div>
+<div class="feature">🤲 الأذكار اليومية</div>
+<div class="feature">🌿 الأدعية</div>
+<div class="feature">✨ أسماء الله الحسنى</div>
+</section>
+<div class="actions">
+<a class="btn primary" href="https://asmbdalhadyallymwny-alt.github.io/noor-aleman/">افتح موقع نور الإيمان</a>
+<button class="btn secondary" id="share">شارك الموقع مع أصدقائك</button>
+</div>
+<p class="note">﴿ أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ ﴾</p>
+</main>
+<script>
+const shareButton=document.getElementById('share');
+shareButton.addEventListener('click',async()=>{
+ const data={title:'نور الإيمان',text:'اكتشف موقع نور الإيمان للقرآن الكريم والأذكار والأدعية:',url:location.href};
+ try{if(navigator.share){await navigator.share(data)}else{await navigator.clipboard.writeText(location.href);shareButton.textContent='تم نسخ رابط المشاركة'}}catch(e){}
+});
+</script>
+</body>
+</html>
