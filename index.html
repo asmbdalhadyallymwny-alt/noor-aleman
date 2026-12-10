@@ -56,7 +56,7 @@ footer{text-align:center;padding:28px;color:var(--muted);font-size:13px}
 <h1 class="brand">نور الإيمان</h1><p class="tag">رفيقك اليومي للقرآن والذكر والعلم النافع</p>
 <div class="salawat">صَلِّ عَلَى النَّبِي ﷺ</div>
 <nav>
-<button class="active" data-go="home">الرئيسية</button><button data-go="quran">القرآن الكريم</button><button data-go="quiz">المسابقة</button><button data-go="azkar">الأذكار</button><button data-go="duas">الأدعية</button><button data-go="tasbeeh">المسبحة</button><button data-go="prayer">مواقيت الصلاة</button><button data-go="names">أسماء الله الحسنى</button><button data-go="progress">إنجازاتي</button><button data-go="admin">لوحة التحكم</button><button data-go="about">عن الموقع</button>
+<button class="active" data-go="home">الرئيسية</button><button data-go="quran">القرآن الكريم</button><button data-go="quiz">المسابقة</button><button data-go="azkar">الأذكار</button><button data-go="duas">الأدعية</button><button data-go="tasbeeh">المسبحة</button><button data-go="prayer">مواقيت الصلاة</button><button data-go="names">أسماء الله الحسنى</button><button data-go="recovery">معًا لنتعافى من الإدمان</button><button data-go="progress">إنجازاتي</button><button data-go="admin">لوحة التحكم</button><button data-go="about">عن الموقع</button>
 </nav></header>
 <main>
 <section id="home" class="show">
@@ -64,7 +64,7 @@ footer{text-align:center;padding:28px;color:var(--muted);font-size:13px}
 <div class="daily"><span class="stat">رسالة اليوم</span><h2 id="dailyTitle">آية اليوم</h2><div class="content" id="dailyText"></div><p id="dailyExplain" class="muted"></p><small id="dailySource"></small></div>
 <div class="grid">
 <button class="tile" data-open="quran">📖<h3>القرآن الكريم</h3><p>اختر السورة واستمع للتلاوة مع متابعة الآيات.</p></button>
-<button class="tile" data-open="quiz">🏆<h3>المسابقة الإسلامية</h3><p>أسئلة متدرجة مع ترتيب عشوائي للإجابات.</p></button>
+<button class="tile" data-open="recovery">💚<h3>معًا لنتعافى من الإدمان</h3><p>خطوات دعم وتشجيع وطلب مساعدة آمنة دون أحكام.</p></button><button class="tile" data-open="quiz">🏆<h3>المسابقة الإسلامية</h3><p>أسئلة متدرجة مع ترتيب عشوائي للإجابات.</p></button>
 <button class="tile" data-open="azkar">🌅<h3>الأذكار</h3><p>أذكار الصباح والمساء والنوم.</p></button>
 <button class="tile" data-open="duas">🤲<h3>الأدعية</h3><p>أدعية قرآنية ونبوية مختارة.</p></button>
 <button class="tile" data-open="tasbeeh">📿<h3>المسبحة</h3><p>عداد بسيط للأذكار.</p></button><button class="tile" data-open="prayer">🕌<h3>مواقيت الصلاة</h3><p>مواقيت حسب المدينة.</p></button><button class="tile" data-open="names">✨<h3>أسماء الله الحسنى</h3><p>الأسماء ومعانيها.</p></button><button class="tile" data-open="progress">🏅<h3>إنجازاتي</h3><p>تابع تقدمك اليومي.</p></button>
@@ -91,6 +91,45 @@ footer{text-align:center;padding:28px;color:var(--muted);font-size:13px}
 <section id="prayer"><h2>🕌 مواقيت الصلاة</h2><div class="panel">
 <p>اختر مدينتك لحساب مواقيت الصلاة اليومية.</p><div class="row"><select id="prayerCity"><option value="Zagazig">الزقازيق</option><option value="Cairo">القاهرة</option><option value="Alexandria">الإسكندرية</option><option value="Mansoura">المنصورة</option><option value="Ismailia">الإسماعيلية</option><option value="Port Said">بورسعيد</option><option value="Tanta">طنطا</option><option value="Suez">السويس</option><option value="Faiyum">الفيوم</option><option value="Aswan">أسوان</option></select><button class="primary" id="loadPrayer">تحديث المواقيت</button></div><p id="prayerDate" class="muted">يتم جلب المواقيت من خدمة خارجية.</p><div class="grid" id="prayerTimes"><p>اضغط تحديث المواقيت.</p></div><small>طريقة الحساب وفق إعدادات الخدمة؛ قد تختلف الدقائق حسب الجهة المحلية.</small></div></section>
 <section id="names"><h2>✨ أسماء الله الحسنى</h2><div class="panel"><p>الأسماء ومعانٍ موجزة للتدبر، وليست تفسيرًا مطولًا.</p><input id="nameSearch" placeholder="ابحث عن اسم أو معنى"><div class="grid" id="namesGrid"></div></div></section>
+
+<section id="recovery">
+<h2>💚 معًا لنتعافى من الإدمان</h2>
+<div class="panel">
+ <div class="hero"><h2>طلب المساعدة شجاعة، والتعافي ممكن خطوة بخطوة.</h2><p>لسنا هنا للحكم عليك. اختر المجال الذي تريد دعمه، وسنساعدك على ترتيب خطوة آمنة لطلب المساندة.</p></div>
+ <p class="muted">هذا القسم للتوعية والتشجيع والمتابعة الذاتية فقط، وليس تشخيصًا أو علاجًا طبيًا. لا يُغني عن طبيب أو أخصائي علاج إدمان.</p>
+ <label for="recoveryType">اختر المجال الذي تريد المساعدة فيه:</label>
+ <select id="recoveryType">
+  <option value="">اختر من القائمة</option>
+  <option>التدخين والنيكوتين</option><option>الإفراط في استخدام الهاتف والإنترنت</option><option>الألعاب الإلكترونية</option><option>المراهنات والقمار</option><option>المواد المخدرة أو الأدوية دون إشراف طبي</option><option>الكحول</option><option>سلوك قهري أو عادة يصعب التحكم فيها</option><option>أريد مساعدة شخص قريب مني</option><option>شيء آخر</option>
+ </select>
+ <div id="recoveryGuide" class="panel" hidden aria-live="polite"></div>
+ <div class="panel">
+  <h3>متابعة لطيفة — دون لوم</h3>
+  <p>كيف كان يومك في طريق التغيير؟</p>
+  <div class="row"><button type="button" data-mood="جيد">🙂 جيد</button><button type="button" data-mood="كان صعبًا">😐 كان صعبًا</button><button type="button" data-mood="أحتاج مساعدة">🤝 أحتاج مساعدة</button></div>
+  <p id="recoveryCheckin" class="muted" aria-live="polite">اختر ما يعبّر عن يومك. لا توجد إجابة خاطئة.</p>
+  <label for="recoveryNote">اكتب خطوة إيجابية صغيرة تنوي القيام بها (اختياري):</label>
+  <textarea id="recoveryNote" rows="3" placeholder="مثال: سأتحدث مع شخص بالغ أثق به."></textarea>
+  <button class="primary" id="saveRecovery">احفظ المتابعة على هذا الجهاز</button>
+  <p id="recoverySaved" class="muted" aria-live="polite"></p>
+  <p class="muted">خصوصيتك مهمة: لا تكتب اسمك أو عنوانك أو تفاصيل شخصية حساسة. المتابعة محفوظة محليًا على هذا المتصفح فقط، ويمكن حذفها من نفس الجهاز.</p>
+  <button id="clearRecovery">حذف المتابعة المحفوظة</button>
+ </div>
+ <div class="panel">
+  <h3>كلمات تعينك على الاستمرار</h3>
+  <p>«لا تيأس؛ فكل خطوة صادقة نحو الأفضل لها قيمة، وإن تعثرت فابدأ من جديد واطلب العون».</p>
+  <p>«التعافي ليس سباقًا ولا يحدث في يوم واحد. التقدم الصغير المتكرر يستحق التقدير».</p>
+  <p>«أنت تستحق المساندة والاحترام، ولا يلزم أن تواجه الأمر وحدك».</p>
+ </div>
+ <div class="panel">
+  <h3>متى تطلب مساعدة مباشرة؟</h3>
+  <p>تحدث مع ولي أمرك أو شخص بالغ موثوق، واطلب مساعدة طبيب أو أخصائي نفسي/علاج إدمان. إذا كان هناك تعاطٍ لمادة أو دواء، فلا توقفه فجأة أو تغيّر الجرعة بنفسك؛ بعض الحالات تحتاج إشرافًا طبيًا.</p>
+  <p><b>إذا كنت أنت أو شخص بجوارك في خطر فوري أو ظهرت أعراض صحية شديدة، اطلب الطوارئ المحلية فورًا وأخبر شخصًا بالغًا موثوقًا.</b></p>
+  <p class="muted">لا نطلب منك مشاركة بياناتك مع الموقع، ولا نقدم وصفات أو بدائل للأدوية.</p>
+ </div>
+</div>
+</section>
+
 <section id="progress"><h2>🏅 إنجازاتي</h2><div class="grid"><div class="tile"><h3>أيام الاستخدام</h3><strong id="daysUsed">0</strong></div><div class="tile"><h3>جلسات المسابقة</h3><strong id="quizSessions">0</strong></div><div class="tile"><h3>إجابات صحيحة</h3><strong id="correctAnswers">0</strong></div><div class="tile"><h3>مرات التسبيح</h3><strong id="tasbeehTotal">0</strong></div><div class="tile"><h3>الأذكار المكتملة</h3><strong id="azkarDone">0</strong></div></div><div class="panel"><h3>سجل الإنجاز</h3><p id="progressNote" class="muted"></p><button id="resetProgress">إعادة ضبط التقدم</button><p class="muted">يُحفظ التقدم على هذا الجهاز والمتصفح فقط.</p></div></section>
 <section id="admin"><h2>⚙️ لوحة إدارة المحتوى</h2><div class="panel"><p><b>إدارة محلية:</b> التغييرات تحفظ على هذا الجهاز فقط، ولا تظهر تلقائيًا لباقي الزوار.</p><label>كلمة مرور محلية (اختيارية للحماية من العبث العابر): <input id="adminPin" type="password" placeholder="أنشئ كلمة مرور"></label><button id="adminUnlock">دخول</button><div id="adminArea" hidden><hr><h3>إضافة حكمة أو رسالة يومية</h3><input id="newDailyTitle" placeholder="العنوان"><input id="newDailyText" placeholder="النص"><input id="newDailySource" placeholder="المصدر"><button class="primary" id="addDaily">إضافة</button><div id="dailyManage"></div><hr><h3>إضافة دعاء</h3><input id="newDuaText" placeholder="نص الدعاء"><input id="newDuaSource" placeholder="المصدر"><button id="addDua">إضافة الدعاء</button><hr><h3>إضافة ذكر</h3><input id="newZikrText" placeholder="نص الذكر"><input id="newZikrCount" type="number" min="1" value="1"><button id="addZikr">إضافة الذكر</button><p id="adminMsg" class="muted"></p></div></div></section>
 <section id="about"><h2>عن نور الإيمان</h2><div class="panel"><p>موقع إسلامي تعليمي يجمع القرآن والأذكار والأدعية والمسابقات في واجهة عربية بسيطة.</p><p class="muted">الموقع لا يصدر فتاوى، ولا يغني عن الرجوع إلى أهل العلم. بيانات التلاوة ومواقيت الخدمات الخارجية تعتمد على توفر مزودي الخدمة والإنترنت.</p></div></section>
@@ -112,17 +151,18 @@ const daily=[
 ];
 let day=Math.floor(Date.now()/86400000), d=daily[((day%daily.length)+daily.length)%daily.length];$('#dailyTitle').textContent=d[0];$('#dailyText').textContent=d[1];$('#dailyExplain').textContent=d[2];$('#dailySource').textContent=d[3];
 
-let surahs=[], selectedSurah=1, ayahData=[], ayahIndex=0, audioQueue=[], queuePos=0, playAll=false;
+let surahs=[], selectedSurah=1, ayahData=[], ayahIndex=0, audioQueue=[], queuePos=0, playAll=false, loadToken=0, audioToken=0;
 const audio=$('#quranAudio');
 async function loadSurahs(){try{let r=await fetch('https://api.alquran.cloud/v1/surah');if(!r.ok)throw Error();let j=await r.json();surahs=j.data;renderSurahs();openSurah(1)}catch(e){$('#surahList').textContent='تعذر تحميل فهرس القرآن. تحقق من الاتصال ثم أعد تحميل الصفحة.'}}
 function renderSurahs(){let q=$('#surahSearch').value.trim();let root=$('#surahList');root.innerHTML='';let list=surahs.filter(s=>s.name.includes(q)||s.englishName.toLowerCase().includes(q.toLowerCase())||String(s.number).includes(q));let g=document.createElement('div');g.className='surah-grid';list.forEach(s=>{let b=document.createElement('button');b.className='surah-btn'+(s.number===selectedSurah?' active':'');b.innerHTML=`<span>${s.number}. ${s.name}</span><small>${s.numberOfAyahs} آية</small>`;b.onclick=()=>openSurah(s.number);g.append(b)});root.append(g)}
 $('#surahSearch').addEventListener('input',renderSurahs);
 $('#toggleList').onclick=()=>{let el=$('#surahList');el.hidden=!el.hidden;$('#toggleList').textContent=el.hidden?'إظهار قائمة السور':'إخفاء قائمة السور'};
-async function openSurah(n){selectedSurah=n;renderSurahs();$('#surahTitle').textContent=surahs[n-1]?.name||'السورة';$('#surahMeta').textContent='جارٍ تحميل السورة...';$('#ayahs').textContent='جارٍ تحميل الآيات...';try{let edition=$('#reciter').value;let [textRes,audioRes]=await Promise.all([fetch(`https://api.alquran.cloud/v1/surah/${n}/quran-uthmani`),fetch(`https://api.alquran.cloud/v1/surah/${n}/${edition}`)]);if(!textRes.ok||!audioRes.ok)throw Error('API');let tj=await textRes.json(),aj=await audioRes.json();ayahData=tj.data.ayahs;audioQueue=aj.data.ayahs.map(x=>x.audio);ayahIndex=0;queuePos=0;playAll=false;$('#surahMeta').textContent=`${tj.data.revelationType==='Meccan'?'مكية':'مدنية'} • ${ayahData.length} آية`;renderAyahs();$('#audioStatus').textContent='تم تحميل السورة. اضغط تشغيل السورة.';audio.pause();audio.removeAttribute('src');audio.load()}catch(e){$('#surahMeta').textContent='تعذر تحميل بيانات السورة أو صوت هذا القارئ. جرّب قارئًا آخر أو أعد المحاولة.';$('#ayahs').textContent='لم يتم تحميل الآيات.'}}
+async function openSurah(n){const token=++loadToken;audioToken++;playAll=false;audio.pause();audio.removeAttribute('src');audio.load();selectedSurah=n;renderSurahs();$('#surahTitle').textContent=surahs[n-1]?.name||'السورة';$('#surahMeta').textContent='جارٍ تحميل السورة...';$('#ayahs').textContent='جارٍ تحميل الآيات...';try{let edition=$('#reciter').value;let [textRes,audioRes]=await Promise.all([fetch(`https://api.alquran.cloud/v1/surah/${n}/quran-uthmani`),fetch(`https://api.alquran.cloud/v1/surah/${n}/${edition}`)]);if(!textRes.ok||!audioRes.ok)throw Error('API');let tj=await textRes.json(),aj=await audioRes.json();if(token!==loadToken)return;if(!tj.data?.ayahs?.length||!aj.data?.ayahs?.length)throw Error('Empty audio');ayahData=tj.data.ayahs;audioQueue=aj.data.ayahs.map(x=>x.audio);if(audioQueue.length!==ayahData.length||audioQueue.some(x=>!x))throw Error('Incomplete audio');ayahIndex=0;queuePos=0;$('#surahMeta').textContent=`${tj.data.revelationType==='Meccan'?'مكية':'مدنية'} • ${ayahData.length} آية`;renderAyahs();$('#audioStatus').textContent='تم تحميل السورة كاملة. اضغط «تشغيل السورة» لتبدأ من أول آية.'}catch(e){if(token!==loadToken)return;audioQueue=[];$('#surahMeta').textContent='تعذر تحميل صوت السورة لهذا القارئ. جرّب قارئًا آخر أو أعد المحاولة.';$('#ayahs').textContent='لم يتم تحميل الآيات.';$('#audioStatus').textContent='لم يكتمل تحميل الصوت؛ لم نبدأ تشغيلًا ناقصًا.'}}
 function renderAyahs(){let root=$('#ayahs');root.innerHTML='';ayahData.forEach((a,i)=>{let span=document.createElement('span');span.className='ayah';span.textContent=a.text+' ۞'+(i+1)+' ';span.onclick=()=>{ayahIndex=i;queuePos=i;playAll=false;$$('.ayah').forEach(x=>x.classList.remove('selected'));span.classList.add('selected');$('#audioStatus').textContent=`تم تحديد الآية ${i+1}. اضغط تشغيل.`};root.append(span)});$('#surahTitle').textContent=surahs[selectedSurah-1]?.name||''}
-function playIndex(i,auto=true){if(!audioQueue.length)return;queuePos=i;ayahIndex=i;audio.src=audioQueue[i];audio.play().then(()=>$('#audioStatus').textContent=`تشغيل الآية ${i+1} من ${audioQueue.length}`).catch(()=>$('#audioStatus').textContent='تعذر تشغيل الصوت. تحقق من الإنترنت أو اختر قارئًا آخر.');$$('.ayah').forEach((x,k)=>x.classList.toggle('selected',k===i))}
-audio.addEventListener('ended',async()=>{if(queuePos+1<audioQueue.length){playIndex(queuePos+1)}else if(playAll&&selectedSurah<114){await openSurah(selectedSurah+1);playAll=true;playIndex(0)}else{$('#audioStatus').textContent='انتهت السورة.'}});
-$('#playSurah').onclick=()=>{if(!audioQueue.length)return;playAll=true;playIndex(0)};
+function playIndex(i){if(!audioQueue.length||i<0||i>=audioQueue.length)return;const token=++audioToken;queuePos=i;ayahIndex=i;audio.src=audioQueue[i];audio.load();$$('.ayah').forEach((x,k)=>x.classList.toggle('selected',k===i));audio.play().then(()=>{if(token===audioToken)$('#audioStatus').textContent=`تشغيل الآية ${i+1} من ${audioQueue.length}`} ).catch(()=>{if(token===audioToken)$('#audioStatus').textContent='تعذر تشغيل الصوت. تحقق من الإنترنت أو جرّب قارئًا آخر.'})}
+audio.addEventListener('ended',()=>{if(queuePos+1<audioQueue.length&&playAll){playIndex(queuePos+1)}else{$('#audioStatus').textContent='اكتملت تلاوة السورة.';playAll=false}});
+audio.addEventListener('error',()=>{if(playAll&&queuePos+1<audioQueue.length){$('#audioStatus').textContent=`تعذر تحميل الآية ${queuePos+1}؛ جارٍ الانتقال للآية التالية.`;playIndex(queuePos+1)}else if(audioQueue.length){playAll=false;$('#audioStatus').textContent='تعذر تحميل ملف الصوت. جرّب قارئًا آخر أو أعد المحاولة.'}});
+$('#playSurah').onclick=()=>{if(!audioQueue.length){$('#audioStatus').textContent='انتظر حتى يكتمل تحميل صوت السورة.';return}playAll=true;playIndex(0)};
 $('#prevAyah').onclick=()=>playIndex(Math.max(0,queuePos-1));$('#nextAyah').onclick=()=>playIndex(Math.min(audioQueue.length-1,queuePos+1));
 $('#nextSurah').onclick=()=>{if(selectedSurah<114)openSurah(selectedSurah+1)};
 $('#reciter').onchange=()=>openSurah(selectedSurah);
@@ -1121,5 +1161,41 @@ const wisdoms=[
 ];
 function rotateDaily(){let s=getStore(),d=s.customDaily?.length?s.customDaily[new Date().getDate()%s.customDaily.length]:wisdoms[Math.floor(Date.now()/86400000)%wisdoms.length];document.getElementById('dailyTitle').textContent=d[0]||'حكمة اليوم';document.getElementById('dailyText').textContent=d[1];document.getElementById('dailySource').textContent=d[2]||'حكمة اليوم';}
 rotateDaily();
+
+
+// Recovery support: non-clinical check-ins stored only in this browser.
+const recoveryAdvice = {
+ 'التدخين والنيكوتين':'ابدأ بطلب دعم شخص بالغ موثوق وطبيب أو عيادة متخصصة. لا تستبدل منتجًا بآخر ولا تستخدم أدوية للإقلاع دون استشارة مختص.',
+ 'الإفراط في استخدام الهاتف والإنترنت':'جرّب تحديد وقت خالٍ من الهاتف، وإبعاد الجهاز وقت النوم، واختيار نشاط واقعي تحبه. إذا تأثر نومك أو دراستك أو علاقاتك فاطلب دعم مختص.',
+ 'الألعاب الإلكترونية':'ضع مع شخص تثق به مواعيد متوازنة للنوم والدراسة واللعب، وخذ فواصل منتظمة. إذا فقدت السيطرة أو تضررت حياتك اليومية فتحدث إلى مختص.',
+ 'المراهنات والقمار':'اطلب مساعدة شخص بالغ موثوق ومختص، وابتعد عن القرارات المالية وقت التوتر. لا تحاول تعويض الخسائر أو إخفاء المشكلة.',
+ 'المواد المخدرة أو الأدوية دون إشراف طبي':'الأولوية للسلامة: تحدث اليوم مع ولي أمرك أو طبيب/مركز علاج إدمان. لا تتوقف فجأة ولا تغيّر الجرعات بنفسك؛ الانسحاب قد يحتاج إشرافًا طبيًا.',
+ 'الكحول':'اطلب تقييمًا طبيًا ومساندة شخص بالغ موثوق. التوقف المفاجئ قد يكون خطرًا على من اعتاد الشرب بكثرة، لذلك لا تحاول تدبير الانسحاب وحدك.',
+ 'سلوك قهري أو عادة يصعب التحكم فيها':'لاحظ المواقف التي تزيد الصعوبة دون لوم نفسك، واطلب دعم مختص نفسي إذا كان الأمر يؤثر في حياتك.',
+ 'أريد مساعدة شخص قريب مني':'تحدث معه بهدوء ومن دون تهديد أو فضح، واعرض أن ترافقه لطلب المساعدة من شخص بالغ موثوق أو مختص. لا تتحمل المسؤولية وحدك.',
+ 'شيء آخر':'يمكنك البدء بمحادثة شخص بالغ تثق به أو مختص صحي، وشرح أثر الأمر على حياتك دون الحاجة إلى مشاركة تفاصيل محرجة هنا.'
+};
+const recoveryTypeEl=document.getElementById('recoveryType');
+if(recoveryTypeEl){
+ recoveryTypeEl.addEventListener('change',()=>{
+  const v=recoveryTypeEl.value, box=document.getElementById('recoveryGuide');
+  box.hidden=!v;
+  box.innerHTML=v?`<h3>خطوة آمنة مقترحة</h3><p>${recoveryAdvice[v]||recoveryAdvice['شيء آخر']}</p><p><b>تذكّر:</b> طلب المساعدة ليس ضعفًا، والتعافي ممكن مع الدعم المناسب.</p>`:'';
+ });
+}
+document.querySelectorAll('[data-mood]').forEach(b=>b.addEventListener('click',()=>{
+ document.getElementById('recoveryCheckin').textContent='سجلت شعورك: '+b.dataset.mood+'. شكرًا لصدقك مع نفسك؛ خذ خطوة صغيرة واطلب الدعم عند الحاجة.';
+}));
+const recoveryKey='noorRecoveryCheckin';
+document.getElementById('saveRecovery')?.addEventListener('click',()=>{
+ const note=document.getElementById('recoveryNote').value.trim();
+ localStorage.setItem(recoveryKey,JSON.stringify({note,updatedAt:new Date().toISOString()}));
+ document.getElementById('recoverySaved').textContent='تم حفظ المتابعة على هذا الجهاز.';
+});
+document.getElementById('clearRecovery')?.addEventListener('click',()=>{
+ localStorage.removeItem(recoveryKey);
+ document.getElementById('recoveryNote').value='';
+ document.getElementById('recoverySaved').textContent='تم حذف المتابعة من هذا المتصفح.';
+});
 
 </script></body></html>
